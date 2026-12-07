@@ -1,0 +1,43 @@
+{
+  "name": "private-payments-mcp",
+  "version": "0.1.0",
+  "private": true,
+  "description": "MCP server that lets an AI agent pay invoices through Solana Privacy Rings under a spending policy, with human approval above a limit and a verifiable receipt per payment.",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": "^22.12.0 || >=24"
+  },
+  "packageManager": "pnpm@10.28.0",
+  "scripts": {
+    "mcp": "tsx src/server.ts",
+    "setup:devnet": "tsx src/setup.ts",
+    "approve": "tsx src/approve.ts",
+    "demo:offline": "tsx src/offline-demo.ts",
+    "demo:devnet": "tsx src/demo.ts",
+    "verify": "tsx src/verify-cli.ts",
+    "start": "tsx src/verify-server.ts",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "check": "pnpm typecheck && pnpm test"
+  },
+  "dependencies": {
+    "@heliuslabs/spr": "0.9.0-alpha",
+    "@modelcontextprotocol/sdk": "1.32.2",
+    "@solana-program/system": "0.14.1",
+    "@solana-program/token": "0.16.1",
+    "@solana/kit": "^8.6.0",
+    "tsx": "^4.23.15",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.7",
+    "typescript": "~5.9.3",
+    "vitest": "^5.1.2"
+  },
+  "pnpm": {
+    "onlyBuiltDependencies": [
+      "esbuild"
+    ]
+  }
+}

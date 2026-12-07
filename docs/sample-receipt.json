@@ -1,0 +1,14 @@
+{
+  "v": 1,
+  "network": "devnet",
+  "signature": "4fakC2Qz7j5J6LyJ6RaY6ZbHoGAuKGBzngVoRNbXZQUhLiq167NFe3XSjQFptUEmevzWBF94Ejt414vzjpMfBiYH",
+  "txViewingKey": "60dec3dba573f2195cca3b7aae154612b4870868df1bb535ecccbb0c168b5446",
+  "recipient": "0181f0115714ce86e89a4d3217548fdc218010d78fbb1f1be1be8350a19016f3c0002da695c0e221c8c57cd034b8fcc40729af5bb3a09fb44f714585fc726986ccaa044be9d3349867f023777aa99cbde1edec42fa4a37cb0179d868536ca4cd567279",
+  "claim": {
+    "mint": "7bQhwifYagXuZS3WGWDEzPrZtBtKVwxHxCwGv629n3Bk",
+    "amount": "240000000",
+    "decimals": 6,
+    "symbol": "dUSD",
+    "reference": "INV-101"
+  }
+}

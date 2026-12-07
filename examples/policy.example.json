@@ -1,0 +1,10 @@
+{
+  "asset": { "symbol": "dUSD", "decimals": 6 },
+  "approvalAbove": "500",
+  "maxPerPayment": "2000",
+  "maxPerDay": "3000",
+  "payees": {
+    "A1XfXCM51bmUeQUmtxqme3mirudXEpr6sc6ACxPzn2Kb": "Cloud hosting",
+    "A6yH2Pnq3AkCvkDRNsPpwJ1GTxToewRQcFSnzAoSa5qB": "Market data API"
+  }
+}

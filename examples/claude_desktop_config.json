@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "private-payments": {
+      "command": "pnpm",
+      "args": ["--dir", "/absolute/path/to/private-payments-mcp", "-s", "mcp"]
+    }
+  }
+}
